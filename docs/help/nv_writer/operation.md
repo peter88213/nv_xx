@@ -172,7 +172,9 @@
 ## Format text
 
 -   `${Ctrl}`-`I` formats the selected text "${Emphasis}".
+    If the selection is already emphasized, the command removes the formatting.
 -   `${Ctrl}`-`B` formats the selected text "`${Strong emphasis}`".
+    If the selection is already strongly emphasized, the command removes the formatting.
 -   `${Ctrl}`-`M` removes "${Emphasis}" and "`${Strong emphasis}`" formatting
     from the selection.
 
