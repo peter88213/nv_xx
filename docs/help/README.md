@@ -50,6 +50,7 @@ provides further detailed instructions in English.
 - [${Help} menu](help_menu.md)
 - [Tree view context menu](tree_context_menu.md)
 - [The toolbar](toolbar.md)
+- [The color chooser dialog](color_palette.md)
 
 
 ## Properties reference

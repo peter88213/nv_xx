@@ -1,16 +1,9 @@
-[novelibre ${Home page}](https://github.com/peter88213/novelibre) > [xxx pages](../../) > [${Help}](../) > nv_color_palette
+[novelibre ${Home page}](https://github.com/peter88213/novelibre) > [xxx pages](../../) > [${Help}](../) > The color chooser dialog
 
 -------------
 
-# nv_color_palette
+# The color chooser dialog
 
-**User guide**
-
-This page refers to the latest [nv_color_palette](https://github.com/peter88213/nv_color_palette/) release.
-You can open it with **${Help} > ${Color palette plugin help}** 
-or `F1` when the palette dialog is active.
-
---
 
 ## Predefined palette
 
