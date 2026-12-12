@@ -143,7 +143,7 @@
 -   `${Ctrl}`-`${Shift}`-`Y` changes the case of the selected text to
     lowercase.
 -   `${Ctrl}`-`${Shift}`-`C` capitalizes every word in the selection.
--   `${Ctrl}`-`${Shift}`-`S` toggles the case of each character in the
+-   `${Ctrl}`-`${Shift}`-`Z` toggles the case of each character in the
     selection.
 
 ## Undo/Redo
