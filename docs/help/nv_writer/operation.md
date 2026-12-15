@@ -98,6 +98,14 @@
     words and also extend the selection.
 -   `Up` and `Down` move the cursor one line up or down and clear any
     selection in the text.
+-   `${Ctrl}`-`Up` moves the cursor to the beginning of the previous paragraph
+    following a blank line and clears any selection.
+-   `${Ctrl}`-`${Shift}`-`Up` moves the cursor to the beginning of the previous 
+    paragraph following a blank line and also extends the selection to that point.
+-   `${Ctrl}`-`Down` moves the cursor to the beginning of the next paragraph
+    following a blank line and clears any selection.
+-   `${Ctrl}`-`${Shift}`-`Down` moves the cursor to the beginning of the next 
+    paragraph following a blank line and also extends the selection to that point.
 -   If `Up` or `Down` is typed with `${Shift}` down, then the cursor moves
     and the selection is extended to include the new characters.
 -   `${PgUp}` and `${PgDn}` move the cursor forward or backwards by one
@@ -108,18 +116,18 @@
     selection.
 -   `${Shift}`-`Home` moves the cursor to the beginning of the line and
     also extends the selection to that point.
--   `${Ctrl}`-`Home` and `${Ctrl}`-`Up` move the cursor to the beginning of
-    the text and clear any selection.
--   `${Ctrl}`-`${Shift}`-`Home` and `${Ctrl}`-`${Shift}`-`Up` move the cursor to the
-    beginning of the text and also extend the selection to that point.
+-   `${Ctrl}`-`Home` moves the cursor to the beginning of the text 
+    and clears any selection.
+-   `${Ctrl}`-`${Shift}`-`Home` moves the cursor to the beginning of the text 
+    and also extend the selection to that point.
 -   `End` moves the cursor to the end of the line and clears any
     selection.
 -   `${Shift}`-`End` moves the cursor to the end of the line and extends
     the selection to that point.
--   `${Ctrl}`-`End` and `${Ctrl}`-`Down` move the cursor to the end of the
-    text and clear any selection.
--   `${Ctrl}`-`${Shift}`-`End` and `${Ctrl}`-`${Shift}`-`Down` move the cursor to
-    the end of the text and extend the selection to that point.
+-   `${Ctrl}`-`End` moves the cursor to the end of the text 
+    and clears any selection.
+-   `${Ctrl}`-`${Shift}`-`End` moves the cursor to the end of the text 
+    and extends the selection to that point.
 
 ## Modify text
 
